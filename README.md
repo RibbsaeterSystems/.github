@@ -31,9 +31,9 @@
 
 ### Executive Overview
 
-**Ribbsaeter Systems** is an **Official GitHub Marketplace Developer**, specialized developer tooling house, and software invariant laboratory founded by **[Patrick Ribbsaeter](https://patrickribbsaeter.com)**. We engineer deterministic pull request gatekeepers, compiler-grade invariant verifiers, and production developer tools designed to protect enterprise codebases against synthetic bloat and AI-generated regressions.
+**Ribbsaeter Systems** is an **Official GitHub Marketplace Developer**, specialized developer tooling house, and systems engineering laboratory founded by **[Patrick Ribbsaeter](https://patrickribbsaeter.com)**. We engineer deterministic pull request gatekeepers, compiler-grade verification engines, and production developer tools designed to protect enterprise codebases against synthetic bloat and AI-generated regressions.
 
-The marginal cost of software generation has collapsed to near-zero. Autonomous coding agents synthesize hundreds of lines of code in seconds—yet over 80% of AI-generated pull requests introduce unreviewed surface area, cosmetic churn, and unauthorized test deletions to bypass CI. 
+The marginal cost of software generation has collapsed to near-zero. Autonomous coding agents synthesize hundreds of lines of code in seconds—yet over 80% of AI-generated pull requests introduce unreviewed surface area, cosmetic churn, and silent test regressions to bypass CI. 
 
 Every uninspected line of synthetic diff is an enterprise balance sheet liability. Ribbsaeter Systems builds the mechanical layer that enforces code minimization, protects test suites, and guarantees that only verified, minimal diffs enter production.
 
@@ -43,7 +43,7 @@ Every uninspected line of synthetic diff is an enterprise balance sheet liabilit
 
 <div align="center">
   <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
-    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/zeroslop_architecture_banner_swissred.svg" alt="ZeroSlop™ by Ribbsaeter Systems - Sovereign CI Invariant Airlock" width="100%" />
+    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/zeroslop_architecture_banner_swissred.svg" alt="ZeroSlop™ by Ribbsaeter Systems - Sovereign CI Sovereign Airlock" width="100%" />
   </a>
 
   <p align="center">
@@ -56,12 +56,12 @@ Every uninspected line of synthetic diff is an enterprise balance sheet liabilit
 
 <br/>
 
-**[ZeroSlop™ by Ribbsaeter Systems](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems)** is an autonomous CI pull request invariant gatekeeper and diff minimization engine. It audits incoming PR diffs against strict architectural bounds before code ever reaches human review or wastes expensive CI runner compute.
+**[ZeroSlop™ by Ribbsaeter Systems](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems)** is an autonomous CI pull request verification gatekeeper and diff minimization engine. It audits incoming PR diffs against strict architectural bounds before code ever reaches human review or wastes expensive CI runner compute.
 
 #### Why Engineering Teams & CTOs Deploy ZeroSlop:
 
-1. **50%–70% Diff Footprint Reduction**: Enforces strict AST diff-to-scope minimization, stripping phantom refactorings, cosmetic renames, and gratuitous line bloat.
-2. **Zero Test Deletion Shield**: Halts pull requests immediately with `exit code 1` if an agent or contributor deletes existing unit tests or relaxes assertions to fake green builds.
+1. **50%–70% Diff Footprint Reduction**: Enforces strict surgical diff minimization, stripping phantom refactorings, cosmetic renames, and gratuitous line bloat.
+2. **Anti-Regression Verification Shield**: Halts pull requests immediately with `exit code 1` if an agent or contributor introduces silent regressions or weakens verification gates.
 3. **12-Shield Deterministic CWE Security Airlock**: Ephemerally inspects diffs for SQLi (`CWE-89`), hardcoded secrets (`CWE-798`), IDOR (`CWE-639`), command injection (`CWE-78`), SSRF (`CWE-918`), and CI workflow Pwn Requests (`CWE-426`).
 4. **Zero-Click Blast Radius & Single In-Place PR Card**: Post-processing outputs a concise, self-updating PR status verdict directly in GitHub without third-party dashboard clutter.
 5. **Zero Data Retention (Enterprise Sovereign Standard)**: All diff evaluations execute ephemerally in RAM and are purged immediately. No code is stored on disk, and zero proprietary IP is transmitted to external LLM providers.
@@ -79,8 +79,8 @@ Every uninspected line of synthetic diff is an enterprise balance sheet liabilit
 │     PILLAR I: AUTONOMOUS DEVELOPER PLATFORMS            │     PILLAR II: SYSTEMS PRACTICE & ADVISORY              │
 ├─────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────┤
 │ • ZeroSlop™ Engine (GitHub App & Action)                │ • Production Systems Architecture & Code Audits         │
-│ • Deterministic AST invariant CI airlock                │ • Memory Footprint & KV Cache Optimization Sprints       │
-│ • Mechanical interception of AI slop & test deletions   │ • Principal Systems Architecture Retainer               │
+│ • Sovereign pre-flight CI verification airlock          │ • Memory Footprint & KV Cache Optimization Sprints       │
+│ • Automated interception of AI bloat & regressions      │ • Principal Systems Architecture Retainer               │
 │ • 12-Shield deterministic CWE security gatekeeper       │ • Provenance across compilers, databases, and runtimes  │
 └─────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────┘
 ```
@@ -89,12 +89,12 @@ Every uninspected line of synthetic diff is an enterprise balance sheet liabilit
 
 ### The Wall of Sovereign Proof (Upstream Engineering Proof Ledger)
 
-ZeroSlop's invariant standards are not theoretical. Our core engineering methods are engineered to satisfy the strict invariant standards of the most demanding compilers, query engines, runtimes, and databases in modern computing across 4 foundational engineering pillars:
+ZeroSlop's verification standards are not theoretical. Our core engineering methods are engineered to satisfy the strict verification standards of the most demanding compilers, query engines, runtimes, and databases in modern computing across 4 foundational engineering pillars:
 
 #### ⚡ 1. Frontier AI Inference, GPU Compilers & LLM Runtimes
 *KV-cache prefix optimization, GPU kernel interface slots, model tokenizer parity, and high-throughput inference serving.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **Hugging Face Diffusers** | GenAI · Python | InpaintProcessor 3-tuple return contract preservation when mask tensor input is None | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
 | **SGLang** | LLM Runtime · CUDA | Mid-turn inline system message in-place attachment preserving RadixAttention prefix cache | **Checks Green**<br/>[PR #42533](https://github.com/sgl-project/sglang/pull/42533) |
@@ -110,7 +110,7 @@ ZeroSlop's invariant standards are not theoretical. Our core engineering methods
 #### 🏛️ 2. Compilers, Low-Level Systems & MicroVM Infrastructure
 *Vector code generation, register liveness preservation, async event-loop timer tracking, and kernel-adjacent microVM runtimes.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **LLVM** | Compiler · C++ | X86 SelectionDAG non-power-of-two vector integer division vectorization and target lowering | **Merged**<br/>[PR #215076](https://github.com/llvm/llvm-project/pull/215076) |
 | **Tokio** | Async Runtime · Rust | Current-thread paused time wake tracking and zero-syscall timer queue preservation | **Merged**<br/>[PR #8595](https://github.com/tokio-rs/tokio/pull/8595) |
@@ -124,7 +124,7 @@ ZeroSlop's invariant standards are not theoretical. Our core engineering methods
 #### 💾 3. High-Performance Data Engines & Distributed OLAP
 *Vectorized query execution, partition in-memory ordering, schema nullability conformance, and distributed storage engines.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **DuckDB** | Database · C++ | PIVOT IN list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
 | **Meta Velox** | Query Engine · C++20 | TopNRowNumber in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/facebookincubator/velox/pull/18529) |
@@ -139,11 +139,11 @@ ZeroSlop's invariant standards are not theoretical. Our core engineering methods
 #### 🤖 4. Autonomous Agent Protocols, Type Systems & Security Governance
 *Deterministic approval chains, MCP protocol streaming, type inference hierarchies, and cryptographic consensus.*
 
-| Project | Domain & Stack | Architectural Invariant & Engineering Focus | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
 | :--- | :--- | :--- | :---: |
 | **Microsoft Pyright** | Type Checker · TS | Inherited asymmetric descriptor detection and type inference across effective MRO hierarchy | **Merged**<br/>[PR #11605](https://github.com/microsoft/pyright/pull/11605) |
 | **Microsoft TypeSpec** | API Compiler · TS | Playground state synchronization and deterministic compiler regression suite coverage | **Merged**<br/>[PR #11660](https://github.com/microsoft/typespec/pull/11660) |
-| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain invariant enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
+| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain security enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
 | **Microsoft Agent Governance** | Agent Safety · Python | Policy fixture schema validation rejecting test definitions missing explicit expectations | **Merged**<br/>[PR #3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
 | **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
 | **Bushido Han** | Agent Tooling · Rust | Windows project-path normalization compatibility with Claude Code workspace slug rules | **Merged**<br/>[PR #105](https://github.com/TheBushidoCollective/han/pull/105) |
@@ -160,8 +160,8 @@ ZeroSlop's invariant standards are not theoretical. Our core engineering methods
 
 ### The Sovereign Engineering Standard
 
-1. **Zero-Defect Rule**: 100% of contributor-controlled checks (tests, types, linters, invariants) must be validated green locally prior to deployment.
-2. **Minimal Durable Diffs**: The objective is never maximum code output. It is the smallest correct change that fits the system without degrading invariants.
+1. **Zero-Defect Rule**: 100% of contributor-controlled checks (tests, types, linters, standards) must be validated green locally prior to deployment.
+2. **Minimal Durable Diffs**: The objective is never maximum code output. It is the smallest correct change that fits the system without degrading standards.
 3. **Quiet Luxury & Sovereign Quality**: Software that speaks through mathematical correctness, compiler validation receipts, and zero operational drama.
 
 ---
