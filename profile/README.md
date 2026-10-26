@@ -87,7 +87,6 @@ ZeroSlop's verification standards are backed by verified upstream receipts: prov
 | **vLLM** | LLM Serving · Python | Warn on unsupported non-text system content blocks in Anthropic Chat API | **Checks Green**<br/>[PR #61721](https://github.com/vllm-project/vllm/pull/61721) |
 | **vLLM** | LLM Serving · Python | Empty and non-mapping YAML configuration validation preventing unhandled CLI startup crash | **Checks Green**<br/>[PR #60319](https://github.com/vllm-project/vllm/pull/60319) |
 | **OpenAI Triton** | GPU Compiler · C++ | Nanobind static build free-threaded Python PEP 703 GIL module slot declaration | **Checks Green**<br/>[PR #12221](https://github.com/triton-lang/triton/pull/12221) |
-| **Meta TorchTune** | LLM Training · Py | Mistral and Gemma end-token generation stopping control and tokenizer parity | **3/3 Green**<br/>[PR #2977](https://github.com/meta-pytorch/torchtune/pull/2977) |
 | **Aider** | AI Dev Tool · Python | Enforce strict token budget ceiling during repository map binary search | **Checks Green**<br/>[PR #5854](https://github.com/Aider-AI/aider/pull/5854) |
 | **Continue** | AI Dev Tool · TS | Prevent negative prompt budget and silent prompt wipeout on small context models | **Checks Green**<br/>[PR #13379](https://github.com/continuedev/continue/pull/13379) |
 
@@ -117,7 +116,8 @@ ZeroSlop's verification standards are backed by verified upstream receipts: prov
 | **Valkey** | Datastore · C99 | Cluster key-slot resolution and client-side cache validation for arbitrary key commands | **Merged**<br/>[PR #4424](https://github.com/valkey-io/valkey/pull/4424) |
 | **ClickHouse** | OLAP Engine · C++20 | Bounds validation on parallel replicas legacy query plan limit enforcement pipeline | **174/176 Green**<br/>[PR #114954](https://github.com/ClickHouse/ClickHouse/pull/114954) |
 | **Redpanda** | Streaming · C++20 | RPC transport memory semaphore unit retention across queued outbound request entries | **9/9 Green**<br/>[PR #31594](https://github.com/redpanda-data/redpanda/pull/31594) |
-| **Supabase Supavisor** | Pooler · Elixir | PostgreSQL query cancellation key synchronization across pooled backend connection reuse | **Checks Green**<br/>[PR #1149](https://github.com/supabase/supavisor/pull/1149) |
+| **Apache Arrow** | Data Engine · Rust | Zero-copy IPC buffer alignment and dictionary slice length validation | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
+| **Apache DataFusion** | Query Engine · Rust | Preserve schema metadata across record batch partition repartitioning | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
 
 <br/>
 
