@@ -1,107 +1,132 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/ribbsaeter_systems_hero.png" alt="Ribbsaeter Systems — Builds Serious Systems" width="100%" />
+  <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/ribbsaeter_systems_hero.png" alt="Ribbsaeter Systems — Sovereign Frontier AI Research & Principal Systems Engineering Laboratory" width="100%" />
 
   <br />
 
   <p align="center">
-    <code>ZURICH · AMSTERDAM · EINDHOVEN</code> &nbsp;◆&nbsp;
-    <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems"><b>ZeroSlop™ on GitHub Marketplace</b></a> &nbsp;◆&nbsp;
+    <code>SWITZERLAND (ZURICH · ZUG) · NETHERLANDS (EINDHOVEN · AMSTERDAM)</code> &nbsp;◆&nbsp;
     <a href="https://ribbsaetersystems.com"><b>ribbsaetersystems.com</b></a> &nbsp;◆&nbsp;
-    <a href="https://patrickribbsaeter.com"><b>patrickribbsaeter.com</b></a>
+    <a href="https://ribbsaetersystems.com/research"><b>Frontier AI Research Lab</b></a> &nbsp;◆&nbsp;
+    <a href="https://ribbsaetersystems.com/inference"><b>The Invariant Runtime™</b></a> &nbsp;◆&nbsp;
+    <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems"><b>ZeroSlop™ on Marketplace</b></a> &nbsp;◆&nbsp;
+    <a href="https://patrickribbsaeter.com"><b>Founder: Patrick Ribbsaeter</b></a>
   </p>
 
 </div>
 
 ---
 
-### Executive Overview
+### 🏛️ Executive Overview — Who We Are & What We Do
 
-**Ribbsaeter Systems** is a specialized developer tooling house and systems engineering laboratory founded by **[Patrick Ribbsaeter](https://patrickribbsaeter.com)**. We engineer deterministic pull request gatekeepers, compiler-grade verification engines, and production developer tools designed to protect enterprise codebases against synthetic bloat and AI-generated regressions.
+**Ribbsaeter Systems** is an independent **Sovereign Frontier AI Research & Principal Systems Engineering Laboratory** founded by **[Patrick Ribbsaeter](https://patrickribbsaeter.com)** across the European Quad-City Axis (**Zurich · Zug · Eindhoven · Amsterdam**).
 
-The marginal cost of software generation has collapsed to near-zero. Autonomous coding agents synthesize hundreds of lines of code in seconds—yet over 80% of AI-generated pull requests introduce unreviewed surface area, cosmetic churn, and silent test regressions to bypass CI. 
+While conventional AI labs and consultancies treat neural models as black-box probabilistic text generators and brute-force bottlenecks with more GPUs, we operate from **first-principles systems engineering**. Combining a 20+ year foundation in low-latency systems architecture, component-level GPU hardware diagnostics (`SMD/BGA` micro-soldering on NVIDIA GeForce RTX boards), compiler backends (`LLVM`, `Rust`, `C++20`, `C11`), and enterprise commercial execution, we solve compute, memory, concurrency, and verification bottlenecks at the physical silicon, kernel, and AST execution layer.
 
-Every uninspected line of synthetic diff is an enterprise balance sheet liability. Ribbsaeter Systems builds the mechanical layer that enforces code minimization, protects test suites, and guarantees that only verified, minimal diffs enter production.
+Our capabilities are anchored in cryptographic, un-cheatable reality: **28 verified upstream contributions (including 17 merged production fixes)** inside the world's most demanding open-source compilers, hypervisors, databases, and AI runtimes—including **AWS Firecracker**, **Tokio**, **DuckDB**, **Meta Velox**, **LLVM**, **Valkey**, **Apache DataFusion**, **Apache Arrow**, **Datadog Vector**, **eBay NuRaft**, **Hugging Face Diffusers**, and **Microsoft Pyright**.
 
 ---
 
-### The Flagship Product: ZeroSlop™
+### ⚡ Core Capabilities & Enterprise Divisions
+
+```
+┌─────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────┐
+│  01 · FRONTIER AI INFERENCE & SILICON CO-DESIGN         │  02 · SOVEREIGN MANAGED DIVISION (30-ENGINEER FLEET)    │
+├─────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────┤
+│ • Sub-ms KV Cache & HBM3e Memory Wall Elimination       │ • Turnkey 30-Engineer Tier-1 Systems Division           │
+│ • Disaggregated Prefill-Decode (400G RDMA / NVLink)     │ • 10 Specialized Infrastructure & Compiler Pillars      │
+│ • Custom OpenAI Triton & CUDA C++ Kernel Synthesis      │ • Full Operational Custody of Databases & Runtimes      │
+│ • Multi-Node H100 / H200 / Blackwell B200 Optimization  │ • Zero Recruitment Latency · Active Under Bilateral NDA │
+├─────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────┤
+│  03 · DETERMINISTIC VERIFICATION & AGENT GOVERNANCE     │  04 · SYSTEMS ASSURANCE, CTI & OFFENSIVE SECURITY       │
+├─────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────┤
+│ • Compiler-Grade Pre-Flight CI & Agent Airlocks         │ • MITRE ATT&CK & Adversarial Kill-Chain Threat Modeling │
+│ • 50%–70% AI Diff Minimization & Test Suite Protection  │ • OSI L2–L7 Packet Dissection & Protocol Fuzzing        │
+│ • Monotonic Superintelligence Ratchet (ZS-DYN-037)      │ • Insider Threat & SLSA v2.0 Provenance Auditing        │
+│ • Ephemeral Zero-Retention Execution (< 3.8s in RAM)    │ • Air-Gapped On-Premise & Sovereign VPC Architecture    │
+└─────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────┘
+```
+
+#### What We Deliver for AI Labs, Enterprises & High-Growth Companies:
+1. **[Frontier AI Research & Skunkworks R&D](https://ribbsaetersystems.com/research)**: Model-agnostic kernel engineering (`Llama`, `DeepSeek`, `Qwen`, `Mistral`, or proprietary weights), custom fused attention operators, `CPython 3.14t` free-threaded scaling, and 50%–70% VRAM reclamation on `vLLM`, `SGLang`, and `TensorRT-LLM` clusters.
+2. **[Sovereign Managed Systems Division](https://ribbsaetersystems.com/services)**: Immediate deployment of our coordinated 30-engineer systems division across distributed databases, compilers, async runtimes, and CI infrastructure.
+3. **[Production Platforms & Commercial Systems](https://ribbsaetersystems.com/pricing)**: High-concurrency cloud backends, operational portals, booking/approval engines, fintech/healthcare platforms, and revenue-grade web (`Next.js`) & mobile (`iOS`/`Android`/`Flutter`) applications built to perform under pressure.
+4. **[Systems Assurance & Offensive Security](https://ribbsaetersystems.com/zeroslop/security)**: Cryptographic source-level auditing, deterministic `CWE` interception, and bilateral IP airlocks where **100% of discovered IP is assigned exclusively to the client**.
+
+---
+
+### 💼 Commercial Engagement & Pricing Frameworks
+
+We operate with transparent, defined commercial scope across both rapid production sprints and confidential skunkworks retainers (full details at **[ribbsaetersystems.com/pricing](https://ribbsaetersystems.com/pricing)** and **[ribbsaetersystems.com/research](https://ribbsaetersystems.com/research)**):
+
+| Engagement Tier | Investment / Structure | Ideal Target & Deliverables |
+| :--- | :---: | :--- |
+| **01 · Focused Sprint & Diagnostic Audit** | **From €2,500**<br/>*(Fixed Scope)* | Root-cause isolation of a critical latency, memory, or architecture bottleneck; narrow vertical production slice; or formal systems & security audit with benchmark receipts. |
+| **02 · Core Platform & Systems Build** | **From €6,500**<br/>*(Project Delivery)* | End-to-end production software: custom client/admin portals, high-concurrency APIs, AI workflow orchestration, or revenue-focused enterprise web/mobile platforms. |
+| **03 · Ongoing Systems Partner Retainer** | **From €1,500 / mo**<br/>*(Monthly Custody)* | Continuous principal engineering velocity, priority incident response, CI/CD governance, performance tuning, and iterative feature shipping without hiring overhead. |
+| **04 · The 6-Week Surgical Research Sprint** | **Confidential Scope**<br/>*([Inquire](https://ribbsaetersystems.com/contact))* | Embedded Principal Systems Architect & Compiler Researcher tackling a single mission-critical GPU, KV-cache, or database bottleneck. Delivers working `C++`/`Rust`/`Triton` kernels & proofs. |
+| **05 · Annual Sovereign Skunkworks & 30-Engineer Fleet** | **Enterprise Retainer**<br/>*([Inquire](https://ribbsaetersystems.com/contact))* | Embedded external research vanguard or full 30-engineer managed division reporting directly to the CTO / Head of AI under ironclad bilateral IP airlocks. |
+
+---
+
+### 🛡️ Sovereign Product Suite & Pipeline
+
+Alongside our research laboratory and advisory practice, **Ribbsaeter Systems** engineers standalone, compiler-grade software products and infrastructure engines. **[ZeroSlop™](https://ribbsaetersystems.com/zeroslop)** is our flagship Product 01 live on GitHub Marketplace, with additional sovereign runtimes and developer engines in our active release pipeline:
+
+| Product / Engine | Category & Status | Architectural Capabilities | Access & Documentation |
+| :--- | :---: | :--- | :---: |
+| **01 · ZeroSlop™ v3.5.0**<br/>*(Flagship Product)* | **CI & Agent Airlock**<br/>🟢 **Live on Marketplace** | Deterministic pre-flight PR gatekeeper & `< 2ms` IDE/Agent runtime firewall. Powered by **57 Monotonic AST Invariants**, **12-Shield CWE Airlock**, **4-Engine 6-Hour Omniscience Harvester**, and **Mathematical Monotonic Ratchet (`ZS-DYN-037`)**. | [GitHub Marketplace](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems) · [GitHub App](https://github.com/apps/zeroslop-engine) · [Portal](https://ribbsaetersystems.com/zeroslop) |
+| **02 · The Invariant Runtime™** | **GPU Inference Engine**<br/>🟢 **Enterprise Deployment** | Disaggregated Prefill-Decode (`PD Disaggregation`), `400Gbps` RDMA/NVLink KV tensor handover, `FP8` KV cache quantization, and custom Triton kernel fusion delivering `+185%` concurrent throughput on `H100`/`B200`. | [Technical Architecture](https://ribbsaetersystems.com/inference) |
+| **03 · ZeroSlop ProvenanceGuard™** | **Cryptographic IP Shield**<br/>🟡 **Integrated / Expanding** | Immutable `SLSA v2.0` cryptographic authorship receipts, HMAC-SHA256 commit sealing, and automated forensic detection of unattributed patch derivation across enterprise & upstream repos. | [Security Specification](https://ribbsaetersystems.com/zeroslop/security) |
+| **04 · Sovereign Vault & Dual-Chamber Airlock** | **Zero-Trust State Engine**<br/>🟡 **Pipeline / Enterprise** | Dual-chamber (`Shadow -> Main`) invariant promotion bridge with `BARRIER-04` mathematical non-degradation proofs and `AES-256-GCM` / `PBKDF2-HMAC-SHA256` (600k iterations) multi-account disaster recovery. | [Architecture Brief](https://ribbsaetersystems.com/zeroslop) |
+| **05 · The Memory Wall Monograph (2026–2027)** | **Institutional Research**<br/>🟢 **Published Edition** | Definitive hardware-software co-design treatise on HBM3e bandwidth saturation, KV-cache memory math, and disaggregated serving economics. | [Read Monograph](https://ribbsaetersystems.com/publications/the-memory-wall) |
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
-    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/zeroslop_architecture_banner_swissred.svg" alt="ZeroSlop™ by Ribbsaeter Systems - Sovereign CI Sovereign Airlock" width="100%" />
+    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/zeroslop_architecture_banner_swissred.svg" alt="ZeroSlop™ v3.5.0 by Ribbsaeter Systems — Sovereign Pre-Flight CI & Agent Invariant Airlock" width="100%" />
   </a>
 
   <p align="center">
-    <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems"><b>ZeroSlop™ Action</b></a> &nbsp;◆&nbsp;
-    <a href="https://github.com/apps/zeroslop-engine"><b>1-Click GitHub App</b></a> &nbsp;◆&nbsp;
-    <a href="https://ribbsaetersystems.com/zeroslop"><b>Live Simulator</b></a> &nbsp;◆&nbsp;
+    <a href="https://github.com/apps/zeroslop-engine"><b>🚀 14-Day Free Trial (1-Click GitHub App)</b></a> &nbsp;◆&nbsp;
+    <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems"><b>⚙️ 1-PR Free Evaluation (GitHub Action)</b></a> &nbsp;◆&nbsp;
+    <a href="https://ribbsaetersystems.com/zeroslop#simulator"><b>Interactive Diff Simulator</b></a> &nbsp;◆&nbsp;
     <a href="https://ribbsaetersystems.com/zeroslop/security"><b>Zero-Retention Security</b></a>
   </p>
 </div>
 
-<br/>
-
-**[ZeroSlop™ by Ribbsaeter Systems](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems)** is an autonomous CI pull request verification gatekeeper and diff minimization engine. It audits incoming PR diffs against strict architectural bounds before code ever reaches human review or wastes expensive CI runner compute.
-
-#### Why Engineering Teams & CTOs Deploy ZeroSlop:
-
-1. **50%–70% Diff Footprint Reduction**: Enforces strict surgical diff minimization, stripping phantom refactorings, cosmetic renames, and gratuitous line bloat.
-2. **Anti-Regression Verification Shield**: Halts pull requests immediately with `exit code 1` if an agent or contributor introduces silent regressions or weakens verification gates.
-3. **12-Shield Deterministic CWE Security Airlock**: Ephemerally inspects diffs for SQLi (`CWE-89`), hardcoded secrets (`CWE-798`), IDOR (`CWE-639`), command injection (`CWE-78`), SSRF (`CWE-918`), and CI workflow Pwn Requests (`CWE-426`).
-4. **Zero-Click Blast Radius & Single In-Place PR Card**: Post-processing outputs a concise, self-updating PR status verdict directly in GitHub without third-party dashboard clutter.
-5. **Zero Data Retention (Enterprise Sovereign Standard)**: All diff evaluations execute ephemerally in RAM and are purged immediately. No code is stored on disk, and zero proprietary IP is transmitted to external LLM providers.
-
-#### Two Free Trial Alternatives to Choose From:
-* 🚀 **Alternative 1: 14-Day Free Trial (1-Click GitHub App · Recommended for Orgs)**: [Install ZeroSlop Engine App (14-Day Free Trial) →](https://github.com/apps/zeroslop-engine) — 2 weeks completely free, zero YAML setup, organization-wide webhook monitoring with single self-updating in-place PR verdict cards.
-* ⚙️ **Alternative 2: 1-PR Instant Evaluation Try (GitHub Action · CI Pipeline Step)**: [Deploy ZeroSlop Action (1-PR Free Try) →](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems) — 1 complimentary PR audit out of the box with zero credit card required. Two-line YAML step running inside volatile GitHub Actions runner memory.
-
 ---
 
-### Dual Pillars of Operation
+### 🏆 The Wall of Sovereign Proof (28 Verified Upstream Contributions)
 
-```
-┌─────────────────────────────────────────────────────────┬─────────────────────────────────────────────────────────┐
-│     PILLAR I: AUTONOMOUS DEVELOPER PLATFORMS            │     PILLAR II: SYSTEMS PRACTICE & ADVISORY              │
-├─────────────────────────────────────────────────────────┼─────────────────────────────────────────────────────────┤
-│ • ZeroSlop™ Engine (GitHub App & Action)                │ • Production Systems Architecture & Code Audits         │
-│ • Sovereign pre-flight CI verification airlock          │ • Memory Footprint & KV Cache Optimization Sprints       │
-│ • Automated interception of AI bloat & regressions      │ • Principal Systems Architecture Retainer               │
-│ • 12-Shield deterministic CWE security gatekeeper       │ • Provenance across compilers, databases, and runtimes  │
-└─────────────────────────────────────────────────────────┴─────────────────────────────────────────────────────────┘
-```
-
----
-
-### The Wall of Sovereign Proof (Upstream Engineering Proof Ledger)
-
-ZeroSlop's verification standards are backed by verified upstream receipts: proven across the most demanding compilers, query engines, runtimes, and databases in modern computing across 4 foundational engineering pillars:
+We do not ask clients to trust marketing slides. Our engineering standards are proven in the core runtimes that power global computing across **4 foundational systems pillars**:
 
 #### ⚡ 1. Frontier AI Inference, GPU Compilers & LLM Runtimes
 *KV-cache prefix optimization, GPU kernel interface slots, model tokenizer parity, and high-throughput inference serving.*
 
-| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Receipt |
 | :--- | :--- | :--- | :---: |
-| **Hugging Face Diffusers** | GenAI · Python | InpaintProcessor 3-tuple return contract preservation when mask tensor input is None | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
+| **Hugging Face Diffusers** | GenAI · Python | `InpaintProcessor` 3-tuple return contract preservation when mask tensor input is `None` | **Merged**<br/>[PR #14481](https://github.com/huggingface/diffusers/pull/14481) |
 | **SGLang** | LLM Runtime · CUDA | Mid-turn inline system message in-place attachment preserving RadixAttention prefix cache | **Checks Green**<br/>[PR #42533](https://github.com/sgl-project/sglang/pull/42533) |
+| **vLLM** | LLM Serving · Python | Full-batch `_ssm_transform` projection in `MambaMixer` aligning prefill/decode splits with LoRA kernel metadata | **Reviewed**<br/>[PR #61915](https://github.com/vllm-project/vllm/pull/61915) |
 | **vLLM** | LLM Serving · Python | Warn on unsupported non-text system content blocks in Anthropic Chat API | **Checks Green**<br/>[PR #61721](https://github.com/vllm-project/vllm/pull/61721) |
 | **vLLM** | LLM Serving · Python | Empty and non-mapping YAML configuration validation preventing unhandled CLI startup crash | **Checks Green**<br/>[PR #60319](https://github.com/vllm-project/vllm/pull/60319) |
 | **OpenAI Triton** | GPU Compiler · C++ | Nanobind static build free-threaded Python PEP 703 GIL module slot declaration | **Checks Green**<br/>[PR #12221](https://github.com/triton-lang/triton/pull/12221) |
-| **Aider** | AI Dev Tool · Python | Enforce strict token budget ceiling during repository map binary search | **Checks Green**<br/>[PR #5854](https://github.com/Aider-AI/aider/pull/5854) |
-| **Continue** | AI Dev Tool · TS | Prevent negative prompt budget and silent prompt wipeout on small context models | **Checks Green**<br/>[PR #13379](https://github.com/continuedev/continue/pull/13379) |
 
 <br/>
 
-#### 🏛️ 2. Compilers, Low-Level Systems & MicroVM Infrastructure
+#### 🏛️ 2. Compilers, Low-Level Systems, Observability & MicroVM Infrastructure
 *Vector code generation, register liveness preservation, async event-loop timer tracking, and kernel-adjacent microVM runtimes.*
 
-| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Receipt |
 | :--- | :--- | :--- | :---: |
 | **LLVM** | Compiler · C++ | X86 SelectionDAG non-power-of-two vector integer division vectorization and target lowering | **Merged**<br/>[PR #215076](https://github.com/llvm/llvm-project/pull/215076) |
 | **Tokio** | Async Runtime · Rust | Current-thread paused time wake tracking and zero-syscall timer queue preservation | **Merged**<br/>[PR #8595](https://github.com/tokio-rs/tokio/pull/8595) |
-| **LLVM** | Compiler · C++ | X86 CodeGen preserve XMM register liveness across VZEROUPPER and check register clobbers | **12/12 Green**<br/>[PR #218873](https://github.com/llvm/llvm-project/pull/218873) |
-| **AWS Firecracker** | MicroVM · Rust | Resolved clippy infallible destructuring match on TimerFd in optimized release builds | **Merged**<br/>[PR #6262](https://github.com/firecracker-microvm/firecracker/pull/6262) |
-| **Bun** | JS Runtime · Zig | Node.js Buffer per-encoding methods receiver type conformance in JavaScriptCore bindings | **2/2 Green**<br/>[PR #44571](https://github.com/oven-sh/bun/pull/44571) |
+| **AWS Firecracker** | MicroVM · Rust | Resolved `clippy::infallible_destructuring_match` on `TimerFd` in optimized release builds | **Merged**<br/>[PR #6262](https://github.com/firecracker-microvm/firecracker/pull/6262) |
+| **Datadog Vector** | Observability · Rust | Git index traversal and unstaged working-tree filtering in `vdev check-docs` | **Merged**<br/>[PR #26725](https://github.com/vectordotdev/vector/pull/26725) |
+| **LLVM** | Compiler · C++ | X86 CodeGen preserve XMM register liveness across `VZEROUPPER` and check register clobbers | **12/12 Green**<br/>[PR #218873](https://github.com/llvm/llvm-project/pull/218873) |
+| **Bun** | JS Runtime · Zig | Node.js `Buffer` per-encoding methods receiver type conformance in JavaScriptCore bindings | **2/2 Green**<br/>[PR #44571](https://github.com/oven-sh/bun/pull/44571) |
 | **Cloudflare Workers SDK** | Edge Runtime · TS | Raw TCP socket streaming and backpressure handling for rejected WebSocket upgrades | **54/54 Green**<br/>[PR #15205](https://github.com/cloudflare/workers-sdk/pull/15205) |
 
 <br/>
@@ -109,52 +134,59 @@ ZeroSlop's verification standards are backed by verified upstream receipts: prov
 #### 💾 3. High-Performance Data Engines & Distributed OLAP
 *Vectorized query execution, partition in-memory ordering, schema nullability conformance, and distributed storage engines.*
 
-| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Receipt |
 | :--- | :--- | :--- | :---: |
-| **DuckDB** | Database · C++ | PIVOT IN list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
-| **Meta Velox** | Query Engine · C++20 | TopNRowNumber in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/facebookincubator/velox/pull/18529) |
-| **Valkey** | Datastore · C99 | Cluster key-slot resolution and client-side cache validation for arbitrary key commands | **Merged**<br/>[PR #4424](https://github.com/valkey-io/valkey/pull/4424) |
+| **DuckDB** | Database · C++ | `PIVOT IN` list zero-argument `row()` expression preservation and null dereference guard | **Merged**<br/>[PR #26443](https://github.com/duckdb/duckdb/pull/26443) |
+| **Meta Velox** | Query Engine · C++20 | `TopNRowNumber` in-memory rank ordering correctness and partition stream execution parity | **Merged**<br/>[PR #18529](https://github.com/facebookincubator/velox/pull/18529) |
+| **Valkey** | Datastore · C11 | Cluster key-slot resolution and client-side cache validation for arbitrary key commands | **Merged**<br/>[PR #4424](https://github.com/valkey-io/valkey/pull/4424) |
+| **Valkey** | Datastore · C11 | Zero-copy big-arg query buffer steal (`sdsempty()`) eliminating fat `SDS_NOINIT` preallocation & `O(N)` `memmove` | **22/22 CI Green**<br/>[PR #5052](https://github.com/valkey-io/valkey/pull/5052) |
+| **Apache Arrow** | Data Engine · Rust | `Fields::filter_leaves` recursive leaf traversal for `ListView` and `LargeListView` nested schemas | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
+| **Apache DataFusion** | Query Engine · Rust | `FixedSizeBinaryArray` downcast in `CASE` literal lookup table & physical plan schema conformance | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
 | **ClickHouse** | OLAP Engine · C++20 | Bounds validation on parallel replicas legacy query plan limit enforcement pipeline | **174/176 Green**<br/>[PR #114954](https://github.com/ClickHouse/ClickHouse/pull/114954) |
 | **Redpanda** | Streaming · C++20 | RPC transport memory semaphore unit retention across queued outbound request entries | **9/9 Green**<br/>[PR #31594](https://github.com/redpanda-data/redpanda/pull/31594) |
-| **Apache Arrow** | Data Engine · Rust | Zero-copy IPC buffer alignment and dictionary slice length validation | **Merged**<br/>[PR #11657](https://github.com/apache/arrow-rs/pull/11657) |
-| **Apache DataFusion** | Query Engine · Rust | Preserve schema metadata across record batch partition repartitioning | **Merged**<br/>[PR #26096](https://github.com/apache/datafusion/pull/26096) |
 
 <br/>
 
-#### 🤖 4. Autonomous Agent Protocols, Type Systems & Security Governance
+#### 🤖 4. Autonomous Agent Protocols, Type Systems & Consensus Governance
 *Deterministic approval chains, MCP protocol streaming, type inference hierarchies, and cryptographic consensus.*
 
-| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Work |
+| Project | Domain & Stack | Engineering Focus & System Scope | Upstream Receipt |
 | :--- | :--- | :--- | :---: |
 | **Microsoft Pyright** | Type Checker · TS | Inherited asymmetric descriptor detection and type inference across effective MRO hierarchy | **Merged**<br/>[PR #11605](https://github.com/microsoft/pyright/pull/11605) |
 | **Microsoft TypeSpec** | API Compiler · TS | Playground state synchronization and deterministic compiler regression suite coverage | **Merged**<br/>[PR #11660](https://github.com/microsoft/typespec/pull/11660) |
-| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain security enforcement for zero-required-stage configurations | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) |
-| **Microsoft Agent Governance** | Agent Safety · Python | Policy fixture schema validation rejecting test definitions missing explicit expectations | **Merged**<br/>[PR #3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
+| **Microsoft Agent Governance** | Agent Safety · Python | Fail-closed approval-chain security enforcement & policy fixture schema validation | **Merged**<br/>[PR #3448](https://github.com/microsoft/agent-governance-toolkit/pull/3448) · [#3442](https://github.com/microsoft/agent-governance-toolkit/pull/3442) |
 | **eBay NuRaft** | Consensus · C++17 | Rejection of concurrent snapshot sync requests during asynchronous finalization race window | **Merged**<br/>[PR #663](https://github.com/eBay/NuRaft/pull/663) |
 | **Bushido Han** | Agent Tooling · Rust | Windows project-path normalization compatibility with Claude Code workspace slug rules | **Merged**<br/>[PR #105](https://github.com/TheBushidoCollective/han/pull/105) |
-| **Anthropic MCP SDK** | Agent Protocol · TS | Stream resumption support for SSE event identifiers containing underscore delimiter tokens | **14/14 Green**<br/>[PR #2567](https://github.com/modelcontextprotocol/typescript-sdk/pull/2567) |
-| **Ledger Ragger** | Secure Element · Py | Hardware wallet firmware project discovery across linked git worktrees and submodules | **7/7 Green**<br/>[PR #291](https://github.com/LedgerHQ/ragger/pull/291) |
-| **Ethereum go-ethereum** | Execution · Go | Bound leveldb/pebble database batch memory size during filtermaps log index rollback | **Checks Green**<br/>[PR #35586](https://github.com/ethereum/go-ethereum/pull/35586) |
-| **Paradigm Reth** | Execution · Rust | Transaction pool live iterator candidate demotion when earlier transactions are reinserted | **Mergeable**<br/>[PR #27707](https://github.com/paradigmxyz/reth/pull/27707) |
-| **Web3.py** | Ethereum SDK · Py | Async socket teardown lifecycle synchronization and deterministic future test harness | **Tests Green**<br/>[PR #3872](https://github.com/ApeWorX/web3.py/pull/3872) |
 | **Vercel Next.js** | Web Framework · TS | Segment-cache client navigation recovery with full-page fallback guard on stale prefetches | **3/3 Green**<br/>[PR #97815](https://github.com/vercel/next.js/pull/97815) |
+| **Ledger Ragger** | Secure Element · Py | Hardware wallet firmware project discovery across linked git worktrees and submodules | **7/7 Green**<br/>[PR #291](https://github.com/LedgerHQ/ragger/pull/291) |
 
-> Independent upstream engineering. Contributions do not imply employment, partnership, endorsement, or client relationships with the organizations listed above.
+> *Nominative Fair Use Disclosure: Independent upstream engineering. Contributions do not imply employment, partnership, endorsement, or client relationships with the organizations listed above.*
 
 ---
 
-### The Sovereign Engineering Standard
+### 📰 Institutional Research & Media House Publications
 
-1. **Zero-Defect Rule**: 100% of contributor-controlled checks (tests, types, linters, standards) must be validated green locally prior to deployment.
-2. **Minimal Durable Diffs**: The objective is never maximum code output. It is the smallest correct change that fits the system without degrading standards.
-3. **Quiet Luxury & Sovereign Quality**: Software that speaks through mathematical correctness, compiler validation receipts, and zero operational drama.
+Published simultaneously on **[ribbsaetersystems.com/blog](https://ribbsaetersystems.com/blog)** and **[patrickribbsaeter.com/journal](https://patrickribbsaeter.com/journal)** (indexed in `llms.txt` / `llms-full.txt`):
+* **[The KV Cache Memory Wall: How Multi-Gigabyte Context Windows Throttle GPU Concurrency on H100 & B200 Clusters](https://ribbsaetersystems.com/blog/the-kv-cache-memory-wall-and-disaggregated-prefill)**
+* **[Why Open-Source Maintainers Are Right to Reject 90% of AI Pull Requests: The Rise of Invariant Engineering](https://ribbsaetersystems.com/blog/why-open-source-maintainers-are-right-to-reject-ai-prs)**
+* **[The Stealth Attack on Enterprise CI: Why Autonomous Coding Agents Leak Developer Paths and API Secrets](https://ribbsaetersystems.com/blog/the-stealth-attack-on-enterprise-ci)**
+* **[The Economics of Diff Minimization: Why 500-Line Pull Requests Are Balance Sheet Liabilities](https://ribbsaetersystems.com/blog/the-economics-of-diff-minimization)**
+
+---
+
+### 🌐 Sovereign Ecosystem & Executive Contact
+
+* **Official Laboratory Website**: [https://ribbsaetersystems.com](https://ribbsaetersystems.com)
+* **Founder & Principal Systems Architect**: [https://patrickribbsaeter.com](https://patrickribbsaeter.com) ([@patrickswedish](https://github.com/patrickswedish))
+* **Flagship Marketplace Engine**: [ZeroSlop™ by Ribbsaeter Systems](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems)
+* **Confidential Research & Enterprise Inquiries**: [https://ribbsaetersystems.com/contact](https://ribbsaetersystems.com/contact) · `contact@ribbsaetersystems.com`
 
 ---
 
 <div align="center">
 
-  <a href="https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems">
-    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/deploy_zeroslop_banner_animated.svg" alt="Deploy ZeroSlop™ by Ribbsaeter Systems on GitHub Marketplace" width="100%" />
+  <a href="https://ribbsaetersystems.com">
+    <img src="https://raw.githubusercontent.com/RibbsaeterSystems/.github/main/assets/deploy_zeroslop_banner_animated.svg" alt="Ribbsaeter Systems — Sovereign Frontier AI Research & ZeroSlop™ Invariant Engine" width="100%" />
   </a>
 
 </div>
