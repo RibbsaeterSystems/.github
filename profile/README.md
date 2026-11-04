@@ -177,7 +177,7 @@ Published simultaneously on **[ribbsaetersystems.com/blog](https://ribbsaetersys
 ### 🌐 Sovereign Ecosystem & Executive Contact
 
 * **Official Laboratory Website**: [https://ribbsaetersystems.com](https://ribbsaetersystems.com)
-* **Founder & Principal Systems Architect**: [https://patrickribbsaeter.com](https://patrickribbsaeter.com) ([@patrickswedish](https://github.com/patrickswedish))
+* **Founder & Principal Systems Architect**: [https://patrickribbsaeter.com](https://patrickribbsaeter.com) ([@PatrickRibbsaeter](https://github.com/PatrickRibbsaeter))
 * **Flagship Marketplace Engine**: [ZeroSlop™ by Ribbsaeter Systems](https://github.com/marketplace/actions/zeroslop-by-ribbsaeter-systems)
 * **Confidential Research & Enterprise Inquiries**: [https://ribbsaetersystems.com/contact](https://ribbsaetersystems.com/contact) · `contact@ribbsaetersystems.com`
 
